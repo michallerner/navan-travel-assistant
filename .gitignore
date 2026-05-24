@@ -1,0 +1,5 @@
+node_modules/
+.env
+.claude/
+travel-assistant/data/profiles/
+travel-assistant/data/summaries/
